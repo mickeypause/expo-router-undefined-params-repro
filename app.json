@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "router-params-repro",
+    "slug": "router-params-repro",
+    "scheme": "routerparamsrepro",
+    "version": "1.0.0",
+    "sdkVersion": "58.0.0",
+    "ios": {
+      "bundleIdentifier": "com.example.routerparamsrepro",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ]
+  }
+}
